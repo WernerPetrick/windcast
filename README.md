@@ -21,8 +21,9 @@ The explainer is the part of Windcast most likely to fail silently — a confide
 **Grounding:** Factual claims (numbers, direction, location on the object) must be traceable to the derived metrics that were sent in. Phrasing and analogy — the plain-English, intuitive layer — is left free-form. The goal is a model that can say things it wasn't told in its own words, but can't say things that weren't computed.
 
 **Evaluation:**
-1. *Structural/factual correctness* — unit tests with fixed inputs and known-bad model responses, plus snapshot/regression testing, to catch outputs that drift from the provided data.
-2. *Consistency checking* — since the derived metrics are computed before being sent to the LLM, the model's qualitative claims can be programmatically cross-checked against those same metrics after generation, rather than trusted at face value.
+
+1. _Structural/factual correctness_ — unit tests with fixed inputs and known-bad model responses, plus snapshot/regression testing, to catch outputs that drift from the provided data.
+2. _Consistency checking_ — since the derived metrics are computed before being sent to the LLM, the model's qualitative claims can be programmatically cross-checked against those same metrics after generation, rather than trusted at face value.
 
 ## Planned Features
 
