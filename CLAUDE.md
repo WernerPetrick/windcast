@@ -28,10 +28,25 @@ In **game** mode the user guesses the windflow by drawing the flow, the AI inter
 
 ## TDD Rules
 
+**Mandatory**: TDD is not optional — always follow this approach when implementing, changing, or planning any work, even if not explicitly requested in the prompt.
+
 - Red: write the smallest failing test for a public function
 - Green: write the smallest code to pass
 - Refactor: improve names, structure, and duplication
 - Scope: test every public function; cover happy and sad paths
+
+## Accessibility
+
+Follow WCAG best practices for every component and element, without exception.
+
+- All interactive elements must be fully keyboard-operable — this applies especially to custom widgets (color pickers, custom sliders, drag interfaces), which do not get keyboard support for free the way native HTML elements do.
+- Use semantic HTML and correct ARIA roles/labels; never rely on visual styling alone to convey state (e.g. selection, disabled, error).
+- Native HTML elements (`<input>`, `<button>`, `<select>`, etc.) are preferred over custom-built equivalents unless a custom widget is explicitly required.
+
+## Verification
+
+- Never accept AI-generated UI code on the basis of reading it alone — always run the dev server and visually confirm the rendered output before accepting.
+- Run the full test suite and confirm all tests pass before considering a task complete.
 
 ## Naming
 
